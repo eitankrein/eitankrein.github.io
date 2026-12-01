@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הדף עבר לכתובת חדשה</title>
+<script>
+  // מאגרים שעברו לארגון Hemda-TLV. כתובת ישנה של אחד מהם מועברת לכתובת החדשה, עם אותו נתיב.
+  var MOVED = [
+    "chem-sims",
+    "redox-game",
+    "chemistry-summer-worksheet-2026",
+    "conductivity-dissolution-simulation",
+    "atomic_numbers",
+    "chemistry-bagrut"
+  ];
+  var NEW_HOST = "https://hemda-tlv.github.io";
+  var first = location.pathname.split("/")[1] || "";
+  if (MOVED.indexOf(first.toLowerCase()) !== -1) {
+    location.replace(NEW_HOST + location.pathname + location.search + location.hash);
+  }
+</script>
+<style>
+  body { font-family: system-ui, Arial, sans-serif; max-width: 34rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  a { color: #0a7d7d; }
+</style>
+</head>
+<body>
+  <h1>הדף לא נמצא</h1>
+  <p>הפעילויות של חמד״ע עברו לכתובת חדשה:</p>
+  <p><a href="https://hemda-tlv.github.io/chem-sims/">hemda-tlv.github.io/chem-sims</a></p>
+</body>
+</html>
